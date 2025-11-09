@@ -1,0 +1,106 @@
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f9fa; /* Light gray background */
+}
+
+/* Fix for fixed navbar covering content */
+body {
+    padding-top: 56px; 
+}
+
+/* Custom Primary Button Color */
+.btn-primary-custom {
+    background-color: pink; 
+    border-color: pink;
+    color: black;
+    
+}
+
+.btn-primary-custom:hover {
+    background-color: darksalmon;
+    border-color: darksalmon;
+    color: white;
+}
+
+/* --- Hero Section Styling --- */
+.hero-section {
+    background: url(assets/beauty_of_joseon_maroc_K_Beauty_casablanca_elf_e.l.f_maroc_casablanca_zwine.ma_zwine_store.webp) no-repeat top center;
+    background-size: cover;
+    height: 100vh; /* Responsive height */
+    position: relative;
+    /* Dark overlay for better text readability */
+}
+.hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.35); /* Subtle dark overlay */
+}
+.hero-section .container {
+    z-index: 10;
+}
+
+/* Style for text inside the hero */
+.hero-section h1, .hero-section p {
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+}
+
+/* --- Product Section Styling --- */
+.product-img {
+    height: 250px; 
+    
+}
+
+.product-card {
+    border-radius: 10px;
+    border: 1px solid #e9ecef; /* Light border */
+   
+}
+
+
+
+.card-title {
+    color: #343a40;
+}
+
+/* --- Footer Styling --- */
+footer a {
+    color: #adb5bd; /* Lighter color for links */
+    transition: color 0.3s ease;
+}
+footer a:hover {
+    color: #f75d59; /* Hover matches custom primary color */
+}
+
+/* =======================================
+   4. Responsive Design (Media Queries)
+   ======================================= */
+
+/* Small Devices (Mobile - less than 768px) - Bootstrap handles most, but we fine-tune */
+@media (max-width: 767.98px) { 
+    .hero-section {
+        height: 60vh; /* Shorter hero on mobile */
+    }
+    .hero-section h1 {
+        font-size: 2.5rem; /* Smaller heading */
+    }
+    .hero-section .lead {
+        font-size: 1rem; /* Smaller subheading */
+    }
+    
+    /* Ensure cards stack neatly (handled by row-cols-1, but good to check) */
+    .row-cols-1 .col {
+        padding-bottom: 15px;
+    }
+}
+
+/* Large Devices (Desktop - 992px and up) */
+@media (min-width: 992px) {
+    .hero-section h1 {
+        font-size: 4rem; /* Larger heading on desktop */
+    }
+}
